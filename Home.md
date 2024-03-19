@@ -41,7 +41,7 @@ See: [table of proposed documentation projects](proposals)
 Selected events from the [official timeline](https://developers.google.com/season-of-docs/docs/timeline): 
 
 | When            | What                                                                    |
-|-----------------+-------------------------------------------------------------------------|
+|-----------------|-------------------------------------------------------------------------|
 | Feb 22          | Organizations can begin submitting applications to Google               |
 | Apr 2           | Organization application deadline                                       |
 | Apr 10          | Accepted organizations announced, doc development can begin             |
