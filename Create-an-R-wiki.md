@@ -27,4 +27,4 @@ Nice to have:
 
 Technical writers interested in working on this project should send an email to heather@r-project.org. Summarise your experience with reference to the "Must have"/"Nice to have" list and include links to your technical writing work or portfolio/résumé/CV.
 
-Technical writers are also encouraged to discuss the project further on the #core-documentation channel of the [R Contributors Slack](https://contributor.r-project.org/slack).
+Technical writers are also encouraged to discuss the project further on the #gsod channel of the [R Contributors Slack](https://contributor.r-project.org/slack).
