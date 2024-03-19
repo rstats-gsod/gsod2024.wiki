@@ -5,8 +5,8 @@ Administrators are Heather Turner <heather.turner@r-project.org> and TBD.
 Learn more about the [[https://www.r-project.org/][R Project for Statistical Computing]].
 
 Important resources for participants include:
-- [[https://developers.google.com/season-of-docs/docs/faq][GSoD FAQ]]
-- [[https://developers.google.com/season-of-docs/docs/tech-writer-guide][Technical Writer Guide]]
+- [GSoD FAQ](https://developers.google.com/season-of-docs/docs/faq)
+- [Technical Writer Guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide)
 
 ** Overview of GSoD
 
