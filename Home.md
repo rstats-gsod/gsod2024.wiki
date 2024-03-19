@@ -2,7 +2,7 @@ Welcome to the GSoD 2024 wiki, which will be the central hub of information abou
 
 Administrators are Heather Turner <heather.turner@r-project.org> and TBD.
 
-Learn more about the [[https://www.r-project.org/][R Project for Statistical Computing]].
+Learn more about the [R Project for Statistical Computing](https://www.r-project.org/).
 
 Important resources for participants include:
 - [GSoD FAQ](https://developers.google.com/season-of-docs/docs/faq)
