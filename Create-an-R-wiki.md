@@ -1,6 +1,6 @@
 ## Problem
 
-The CRAN and R Project websites pages on [contributed documentation](https://cran.r-project.org/other-docs.html), [document collections](https://www.r-project.org/other-docs.html), [books](https://www.r-project.org/doc/bib/R-books.html) and [publications about R](https://www.r-project.org/doc/bib/R-other.html) are out-of-date and no longer maintained. An R wiki similar to those for other open source projects (e.g. [Python](https://wiki.python.org/moin/FrontPage), [Debian](<https://wiki.debian.org/>) and [Emacs](<https://www.emacswiki.org/>)) would provide a more suitable infrastructure for such documentation that could be community maintained.
+The CRAN and R Project websites pages on [contributed documentation](https://cran.r-project.org/other-docs.html), [document collections](https://www.r-project.org/other-docs.html), [books](https://www.r-project.org/doc/bib/R-books.html) and [publications](https://www.r-project.org/doc/bib/R-other.html)  about R are out-of-date and no longer maintained. An R wiki similar to those for other open source projects (e.g. [Python](https://wiki.python.org/moin/FrontPage), [Debian](<https://wiki.debian.org/>) and [Emacs](<https://www.emacswiki.org/>)) would provide a more suitable infrastructure for such documentation that could be community maintained.
 
 ## How would we measure success?
 
