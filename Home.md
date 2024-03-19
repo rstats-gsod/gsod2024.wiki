@@ -20,7 +20,7 @@ In short, one or more selected technical writers will get paid to work on an R-r
 ### Exploration phase
 
  - [Proposed documentation projects](table-of-project-ideas) are gathered by the [R Contribution Working Group](https://contributor.r-project.org/working-group) in collaboration with the R Foundation/R Core Team.
- - Proposals are discussed by R community members/interested technical writers via issues on this repo, or in the #core-documentation channel of the [R Contributors Slack](https://contributor.r-project.org/slack).
+ - Proposals are discussed by R community members/interested technical writers via issues on this repo, or in the #gsod channel of the [R Contributors Slack](https://contributor.r-project.org/slack).
  - Technical writers submit a [statement of interest](https://developers.google.com/season-of-docs/docs/tech-writer-statement) in a proposal to the R GSoD admins (see contacts at the top of this page).
  
 ### Application phase
