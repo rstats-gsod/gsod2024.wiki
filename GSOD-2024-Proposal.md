@@ -38,7 +38,7 @@ The writers will benefit from the mentoring and advice of a steering committee w
 
  - [Heather Turner (@hturner)](https://github.com/hturner): member of the R Foundation, former R Journal Editor, maintainer of 4 CRAN packages, has run several workshops on R package development.
  - [Bettina Grün (@bettinagruen)](https://github.com/bettinagruen): member of the R Foundation, Journal of Statistical Software Editor-in-Chief, former R Journal Editor, maintainer of 5 CRAN packages, manager of the two assistants on the CRAN Team working on CRAN submissions.
- - [gwynn gebeyehu (@nzgwynn)](https://github.com/nzgwynn) data scientist, former lecturer and academic researcher, has experience of technical writing for range of audiences. R user for over 10 years with package development experience.
+ - [gwynn gebeyehu (@nzgwynn)](https://github.com/nzgwynn) data scientist, former lecturer and academic researcher, has experience of technical writing for range of audiences. R user since 2002 with package development experience.
 
 We estimate that this work will take seven months to complete. The technical writers will be hired over staggered periods, with the Junior Writer (CRAN assistant) working 150 hours over May to October and the Senior Writer/Project Manager working 16 hours a month from June to November.
 
