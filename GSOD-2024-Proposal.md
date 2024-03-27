@@ -32,13 +32,15 @@ Project tasks include:
 Work that is out-of-scope for this project:
 * Extensive re-writes of material in the Writing R Extensions manual or the CRAN Repository Policy - the new documentation should complement rather than replace these resources.
 
-We have two strong technical writing candidates for this project, one is currently working as a part-time assistant on the CRAN Team with responsibility for CRAN submissions and the other is a data science consultant with substantial cross-functional experience including project management, CRAN package development and technical documentation writing. The writers will benefit from the mentoring and advice of a steering committee with expertise in CRAN package development and technical writing:
+We have two strong technical writing candidates for this project, one is currently working as a part-time assistant on the CRAN Team with responsibility for CRAN submissions and the other is a data science consultant with substantial cross-functional experience including project management, CRAN package development and technical documentation writing. Although the CRAN assistant is a student, they bring knowledge and experience that is vital for this project's success and will be key to incorporating the documentation into the workflow for handling CRAN submissions. By pairing them with an experienced consultant, we believe the project will generate useful and high quality documentation. 
+
+The writers will benefit from the mentoring and advice of a steering committee with expertise in CRAN package development and technical writing:
 
  - [Heather Turner (@hturner)](https://github.com/hturner): member of the R Foundation, former R Journal Editor, maintainer of 4 CRAN packages, has run several workshops on R package development.
  - [Bettina Grün (@bettinagruen)](https://github.com/bettinagruen): member of the R Foundation, Journal of Statistical Software Editor-in-Chief, former R Journal Editor, maintainer of 5 CRAN packages, manager of the two assistants on the CRAN Team working on CRAN submissions.
  - [gwynn gebeyehu (@nzgwynn)](https://github.com/nzgwynn) data scientist, former lecturer and academic researcher, has experience of technical writing for range of audiences. R user for over 10 years with package development experience.
 
-We estimate that this work will take sevenca months to complete, with the technical writers working part-time. [Add total hours later]
+We estimate that this work will take seven months to complete. The technical writers will be hired over staggered periods, with the Junior Writer (CRAN assistant) working 150 hours over May to October and the Senior Writer/Project Manager working 16 hours a month from June to November.
 
 ## Measuring your project's success
 _How will you know that your new documentation has helped solve your problem? What metrics will you use, and how will you track them?_
@@ -65,30 +67,20 @@ The project itself will take approximately seven months to complete. As we alrea
 |November 1, 2024 - November 30, 2024| Release second version of documentation, write case study, promote within R community | Senior writer, mentors |
 
 ## Project budget
-### General guidelines
-_* You can include your budget in your proposal, or as a separate link. If your budget is fewer than ten items, we recommend including it in your proposal._
-_* All budgets should be in US dollars. We expect grants to range from US000 to US5000; if your project is outside of that range, provide additional information to justify your budget._
-_* We expect the bulk of your budget (60-70% minimum) to be allocated to the technical writer working on your project. We recommend budgeting on a per-project basis wherever possible._
-_* We expect open source projects to use open source tools whenever possible; if your project absolutely requires funds for proprietary software licenses or support, include a justification for the amount._
-_* Other possible expenses include: _
-_* Design work to create branding, logos, templates, or other design assets for your documentation site_
-_* Minimal amounts (<US00) for project swag (t-shirts or stickers for your participants). If you use the Google Season of Docs logo, it must be accompanied by your project or organization logo or name. Your swag may not use the name Google._
-_* Minimal stipends for volunteers who take on considerable mentorship or guidance roles in the project (we recommend no more than 00 per volunteer, please)_
-_* Downstream donations to other open source projects should be no more than 10% of your budget total._
-_* Include other budget items as needed, along with justification for the amount sought. Expense justifications should highlight how the expenditure will contribute to the success of the project as a whole._
 
-### Sample budget
-| Budget item     | Amount     | Running Total | Notes/justifications  |
-|-----------------|------------|---------------|-----------------------|
-| Technical writer 1: general development workflow |  4500  |  4500  | Experienced technical writer from lower-middle-income country    |
-| Technical writer 2: case studies and structural issues |  4500  |  9000  | Experienced technical writer from lower-middle-income country |   
-| Project manager: direct and review updates to the documentation| 3000 | 12000 |  Experienced technical writer/contributor from high-income country    |
-| Volunteer stipends | 1000 | 13000 | Only 2 volunteer stipends required |
-| Donations in lieu of stipend | 1000 | 14000 | Donations to R-Ladies and Minorities in R in lieu of volunteer stipends |
-| Admin | 840 | 14840| 3% payment processing fees on incoming and outgoing payments |
+| Budget   item                 | Amount | Running Total | Notes/justifications                                         |
+|-------------------------------|--------|---------------|--------------------------------------------------------------|
+| Junior writer                 | 4500   | 4500          | Undergraduate with critical knowledge in high-income country |
+| Senior writer/project manager | 9600   | 14100         | Experienced consultant in high-income country                |
+| Volunteer stipend             | 500    | 14600         | Only 1 stipend required                                      |
+| Support to attend [useR! 2024](https://events.linuxfoundation.org/user/register/#registration-rates) and [R Dev Day](https://contributor.r-project.org/r-dev-day-plus-2024/)  | 400    | 15000         | We will cover early-bird registration and travel support for the Junior Writer to attend useR! 2024 and the satellite R Dev Day. This is a unique opportunity to meet other members of the project team in person and to gather early feedback on the project from senior CRAN Team members and CRAN package maintainers |
 
 ## Additional information
 _Include here any additional information that is relevant to your proposal._
-* Previous experience with technical writers or documentation: If you or any of your mentors have worked with technical writers before, or have developed documentation, mention this in your application. Describe the documentation that you produced and the ways in which you worked with the technical writer. For example, describe any review processes that you used, or how the technical writer's skills were useful to your project. Explain how this previous experience may help you to work with a technical writer in Google Season of Docs.
-* Previous participation in Google Season of Docs, Google Summer of Code or others: If you or any of your mentors have taken part in Google Summer of Code or a similar program, mention this in your application. Describe your achievements in that program. Explain how this experience may influence the way you work in Google Season of Docs.
+_* Previous experience with technical writers or documentation: If you or any of your mentors have worked with technical writers before, or have developed documentation, mention this in your application. Describe the documentation that you produced and the ways in which you worked with the technical writer. For example, describe any review processes that you used, or how the technical writer's skills were useful to your project. Explain how this previous experience may help you to work with a technical writer in Google Season of Docs._
+_* Previous participation in Google Season of Docs, Google Summer of Code or others: If you or any of your mentors have taken part in Google Summer of Code or a similar program, mention this in your application. Describe your achievements in that program. Explain how this experience may influence the way you work in Google Season of Docs._
+
+**Previous experience with technical writers or documentation:** Heather Turner, a member of the Steering Committee, co-mentored a project funded by R Foundation that produced the initial version of the [R Dev Guide](https://contributor.r-project.org/rdevguide/). The project took place over 3 months, with the co-mentors (based in the UK and the US) meeting the technical writer (based in India) for 30 minutes each week to discuss the documentation plans and advise on content. The project benefited from the input of a wide group of volunteers belonging to the R Contribution Working Group. Co-mentors or volunteers reviewed pull requests to the documentation and provided additional support through the R-devel Slack workspace. We anticipate similar participation from the community in this project. The steering committee have a wealth of experience related to technical documentation, including writing documentation for R packages published on CRAN, contributing content for the R project website, editing the R Journal and Journal of Statistical Software, and authoring teaching materials on data science and R programming, including R package development.
+
+**Previous participation in Season of Docs, Google Summer of Code, or others:** The R project participated in [Google Season of Docs 2021](https://github.com/rstats-gsod/gsod2021/wiki/GSOD-2021-Case-Study) and [Google Season of Docs 2022](https://github.com/rstats-gsod/gsod2022/wiki/GSOD-2022-Case-Study), in the first case creating a [knowledgebase](https://rconf.gitlab.io/userknowledgebase/main/) and [information board](https://rconf.gitlab.io/userinfoboard/) for the useR! conference and in the second case extending and improving the [R Dev Guide](https://contributor.r-project.org/rdevguide/). These outputs are serving their intended purpose well, in supporting the organizers of useR! and novice contributors to R, respectively, and they continue to be maintained. We have based the current proposal on our experience from those projects. For example, we have found that working with two technical writers helps to mitigate issues that can arise with individual writers affecting their ability to deliver. The steering committee structure helps to ensure documentation is reviewed as it is developed. After the first project we put web analytics in place to help measure the impact of web-based documentation. The R Project has also participated as a Google Summer of Code (GSoC) organization every year since 2008. We typically have around 20 student projects, with a low failure rate and many students remaining engaged with the community. The person we have in mind for the Senior Writer role was a Google Summer of Code 2015 participant.
 
