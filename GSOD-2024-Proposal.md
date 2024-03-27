@@ -34,40 +34,35 @@ Work that is out-of-scope for this project:
 
 We have two strong technical writing candidates for this project, one is currently working as a part-time assistant on the CRAN Team with responsibility for CRAN submissions and the other is a data science consultant with substantial cross-functional experience including project management, CRAN package development and technical documentation writing. The writers will benefit from the mentoring and advice of a steering committee with expertise in CRAN package development and technical writing:
 
-[details need tailoring to this project]
- - [Heather Turner (@hturner)](https://github.com/hturner): chair of the R Contribution Working Group and co-lead of the Digital Infrastructure Incubator project running the Collaboration Campfires.
- - [Bettina Grün (@bettinagruen)](https://github.com/bettinagruen): member of the R Foundation, JSS Editor-in-Chief and former editorial board member of the R Journal, can provide feedback on comprehensibility and readability as well as help with copy-editing.
- - gwynn gebeyehu has a PhD in statistics from the University of Auckland (the birthplace of R). She completed a post-doc at Harvard Business School, and is involved in the R Contribution Working Group and other parts of the R community.
+ - [Heather Turner (@hturner)](https://github.com/hturner): member of the R Foundation, former R Journal Editor, maintainer of 4 CRAN packages, has run several workshops on R package development.
+ - [Bettina Grün (@bettinagruen)](https://github.com/bettinagruen): member of the R Foundation, Journal of Statistical Software Editor-in-Chief, former R Journal Editor, maintainer of 5 CRAN packages, manager of the two assistants on the CRAN Team working on CRAN submissions.
+ - [gwynn gebeyehu (@nzgwynn)](https://github.com/nzgwynn) data scientist, former lecturer and academic researcher, has experience of technical writing for range of audiences. R user for over 10 years with package development experience.
 
-and we estimate that this work will take three months to complete. The GloriousPickle PickleDocs SIG and @GloriousPicklePat (the core maintainer of the ingredient-adding API) have committed to supporting the project.
+We estimate that this work will take sevenca months to complete, with the technical writers working part-time. [Add total hours later]
 
 ## Measuring your project's success
 _How will you know that your new documentation has helped solve your problem? What metrics will you use, and how will you track them?_
 
-GloriousPickle receives an average of ten pull requests a quarter to add or update new ingredients (tagged 'ingredient'). The majority of these pull requests (>60%) are from previous contributors. We believe that this improved documentation will result in more pull requests and more pull requests from new contributors. Since most of our active contributors began by adding ingredients, we also think improving this documentation will result in more active contributors overall.
+This project will be a success if it expedites the time it takes for package maintainers to solve common problems, clearing the pathway for CRAN acceptance and reducing repeat problems.
 
-We will track two metrics (number of ingredient-related pull requests and number of pull requests from new contributors) monthly after the documentation is published. We will also track the number of contributors who have made more than three contributions overall, starting quarterly after the documentation is published.
-
-We would consider the project successful if, after publication of the new documentation:
-* The number of ingredient-related pull requests increases by 20%
-* The number of pull requests from new contributors increases by 15%
-* The number of contributors who have made >3 contributions increases by 10% (beginning the quarter after the documentation is published)
+We would consider the project successful if:
+* The documentation covers at least the top 10 issues identified by the CRAN Team.
+* Website analytics show that the documentation is being viewed by people outside the GSoD project team.   
+* Documented problems occur less frequently as package maintainers proactively check against these issues.
+* The CRAN Team begin to directly link to documented problems/solutions when package (re-)submissions are rejected.
 
 ## Timeline
 _How long do you estimate this work will take? Are you able to breakdown the tech writer tasks by month or week?_
 
-The project itself will take approximately six months to complete. Once the tech writer is hired, we'll spend a month on tech writer orientation, then move onto the audit and friction log, and spend last few months focusing on creating the documentation.
+The project itself will take approximately seven months to complete. As we already have technical writers in mind, we expect to be able to start quickly on prioritising issues to document, then spend the bulk of the time working on the documentation itself.
 
-|Dates	| Action Items  |
-|-------|---------------|
-|April 14, 2022	- April 30, 2022|Orientation, setting up the machines with essential software, planning a schedule for regular progress sync meetings|
-|May 1, 2022 - May 31, 2022| Including case studies and addressing the structural issues of the guide|
-|June 1, 2022 - June 30, 2022| Complete the case studies and include additional chapters to the guide|
-|July 1, 2022 - July 31, 2022| Complete writing the additional chapters and start the general development workflow|
-|August 1, 2022 -  August 31, 2022| Review the additional chapters and complete the general development workflow|
-|September 1, 2022 - September 30, 2022| Review the general development workflow and also review the whole guide to to improve its readability and structure. Identify and improve sections of the guide and the corresponding repository|
-|October 1, 2022 - October 31, 2022| Make general improvements to the guide by incorporating the feedback received from the Collaboration Campfires. Add schematic diagram(s) to the guide to help understand the workflow of the R Development process as a whole and also for its intermediary steps|
-|November 1, 2022 - November 30, 2022| Prepare to present the updated version of the guide to the R Contribution Working Group monthly meeting for the month of November|
+|Dates	| Action Items  | People|
+|-------|---------------|-------|
+|April 10, 2024	- April 30, 2024| Finalising agreements with technical writers| Admin, writers |
+|May 1, 2024 - May 31, 2024| Gathering data on common issues, prioritising | Junior writer, mentors |
+|June 1, 2024 - August 9, 2024| Create first version of documentation | All |
+|August 10, 2024 - October 30, 2024| Test with package maintainers and CRAN Team, update based on feedback | All |
+|November 1, 2024 - November 30, 2024| Release second version of documentation, write case study, promote within R community | Senior writer, mentors |
 
 ## Project budget
 ### General guidelines
