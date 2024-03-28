@@ -1,6 +1,6 @@
 Welcome to the GSoD 2024 wiki, which will be the central hub of information about the R Project participation in the Google Season of Docs (GSoD) 2024.
 
-Administrators are Heather Turner <heather.turner@r-project.org> and TBD.
+The administrators is Heather Turner <heather.turner@r-project.org>.
 
 Learn more about the [R Project for Statistical Computing](https://www.r-project.org/).
 
